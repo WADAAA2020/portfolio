@@ -19,8 +19,8 @@ class Home extends StatelessWidget {
             SizedBox(height: 20),
 
             CircleAvatar(
-              backgroundImage: NetworkImage(
-                "https://metagalaxia.com.br/wp-content/uploads/2022/09/Monkey-D-Luffy-One-Piece.webp",
+              backgroundImage: AssetImage(
+                "assets/foto.png",
               ),
               radius: 75,
             ),
@@ -34,7 +34,7 @@ class Home extends StatelessWidget {
 
             SizedBox(height: 5),
 
-            Text("Bio: bla bla bla"),
+            Text("Aprendiz em Soluções Digitais na Bosch"),
 
             SizedBox(height: 20),
 
