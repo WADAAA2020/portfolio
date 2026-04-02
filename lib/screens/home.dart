@@ -1,6 +1,6 @@
 import 'package:appportfolio/components/botao.dart';
 import 'package:appportfolio/components/link.dart';
-import 'package:appportfolio/components/topo.dart';
+import 'package:appportfolio/components/titulo.dart';
 import 'package:appportfolio/screens/projetos.dart';
 import 'package:flutter/material.dart';
 
@@ -10,7 +10,10 @@ class Home extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Topo()),
+      appBar: AppBar(
+        backgroundColor: Colors.deepPurple,
+        title: Titulo(),
+      ),
 
       body: Center(
         child: Column(

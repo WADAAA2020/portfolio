@@ -1,6 +1,6 @@
+import 'package:appportfolio/components/titulo.dart';
 import 'package:flutter/material.dart';
 import '../components/projeto_card.dart';
-import 'package:appportfolio/components/topo.dart';
 
 class ProjetosPage extends StatefulWidget {
   const ProjetosPage({super.key});
@@ -13,7 +13,10 @@ class _ProjetosPageState extends State<ProjetosPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Topo()),
+      appBar: AppBar(
+        backgroundColor: Colors.deepPurple,
+        title: Titulo(),
+      ),
       // ListView é ideal para listas, pois já vem com scroll (rolagem) automático
       body: ListView(
         padding:  EdgeInsets.all(16),
